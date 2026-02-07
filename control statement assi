@@ -1,0 +1,37 @@
+1. Get input from user for salary, if the salary is below 10,000 display as unskilled labour and if salary is between 11,000 to 15,000 display as skilled labour. 
+If salary is above 15,000 display as manager. The user gives input as whole number:
+package operator;
+
+import java.util.Scanner;
+
+public class Assignment {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Scanner scan=new Scanner (System.in);
+		System.out.println("Enter the salary as whole number");
+		int salary=scan.nextInt();
+		if(salary<10000) {
+			System.out.println(" Unskilled");
+		}
+		else if (salary>=11000 && salary<=15000) {
+			System.out.println("Skilled");
+		}
+		else if (salary>15000) {
+			System.out.println("Manager");
+		}
+	}
+
+2. Using the For-Loop print even numbers like 2,4,6,8 till 20:
+
+{
+for (int i=2 ; i<=20; i+=2) {
+		
+		if (i % 2== 0);
+			System.out.println("even:   "+i);
+		}
+
+
+
+}
